@@ -150,3 +150,9 @@ package = true
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.mutmut]
+source_paths = ["claude_q/"]
+pytest_add_cli_args_test_selection = ["tests/"]
+# mutmut runs pytest from mutants/; copy what the tests read from the root.
+also_copy = ["README.md", "Makefile", "docs/", "pyproject.toml"]
