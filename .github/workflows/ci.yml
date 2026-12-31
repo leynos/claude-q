@@ -82,6 +82,5 @@ jobs:
           output-path: coverage.xml
           format: cobertura
           baseline-python-file: .coverage-baseline.python
-          pytest-workers: ''
           with-ratchet: 'true'
           publish-artefact: 'false'
