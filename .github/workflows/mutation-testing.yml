@@ -25,6 +25,7 @@ jobs:
       id-token: write  # OIDC workflow-source resolution
     uses: leynos/shared-actions/.github/workflows/mutation-mutmut.yml@cf35217c1372ad9ab76a841fb642b84ee3b98da7
     with:
+      mutmut-version: "3.6.0"
       paths: "claude_q/"
       module-prefix-strip: ""
 
